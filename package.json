@@ -1,0 +1,17 @@
+{
+  "name": "cf-static-site-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-dependency static site generator for Cloudflare Pages, with route-level indexability so hreflang never points at a noindex page.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node preview.mjs",
+    "test": "node --test",
+    "check": "node --test && node build.mjs"
+  },
+  "license": "MIT"
+}
